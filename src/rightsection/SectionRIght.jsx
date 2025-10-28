@@ -9,6 +9,7 @@ const SectionRIght = () => {
             <Card1/>
             <Card2/>
             <Card3/>
+            <syntax 
 
 
         </div>
